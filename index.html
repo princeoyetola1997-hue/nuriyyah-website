@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0709">
+<title>The Art of Being You — Nuriyyah</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="gate" role="dialog" aria-label="Welcome">
+  <div class="gate-inner">
+    <p class="gate-title">The Art of Being You</p>
+    <h1 class="gate-name">Nuriyyah</h1>
+    <p class="gate-by">created by Sodiq</p>
+    <button class="btn" id="enterBtn" type="button">Enter Experience</button>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<canvas id="gold" aria-hidden="true"></canvas>
+
+<div class="tools">
+  <button class="chip" id="voiceBtn" type="button" aria-pressed="false" hidden>Listen</button>
+  <button class="chip" id="musicBtn" type="button" aria-pressed="false" hidden>Music on</button>
+</div>
+
+<nav class="dots" aria-label="Chapters">
+  <a href="#c1" aria-label="Chapter 1: The Arrival"></a>
+  <a href="#c2" aria-label="Chapter 2: The Portrait"></a>
+  <a href="#c3" aria-label="Chapter 3: The Beauty of Being You"></a>
+  <a href="#c4" aria-label="Chapter 4: A Prayer for You"></a>
+  <a href="#c5" aria-label="Chapter 5: A Little Surprise"></a>
+  <a href="#c6" aria-label="Chapter 6: A Message from Sodiq"></a>
+</nav>
+
+<main>
+  <section class="chap" id="c1">
+    <p class="num">Chapter 01 · The Arrival</p>
+    <h2 class="display rv">Nuriyyah</h2>
+    <p class="lead rv" data-say>Sometimes, a simple thought can brighten someone’s day. I just wanted to create something small to remind you that you are appreciated.</p>
+    <a class="next rv" href="#c2" aria-label="Continue to the portrait">Continue</a>
+  </section>
+
+  <section class="chap" id="c2">
+    <p class="num">Chapter 02 · The Portrait</p>
+    <figure class="portrait rv" id="portrait">
+      <div class="frame">
+        <div class="mono" id="mono" aria-hidden="true">N</div>
+      </div>
+      <figcaption>Nuriyyah</figcaption>
+    </figure>
+  </section>
+
+  <section class="chap" id="c3">
+    <p class="num">Chapter 03 · The Beauty of Being You</p>
+    <h2 class="display sm rv">The beauty of being you</h2>
+    <div class="prose">
+      <p class="rv" data-say>Nuriyyah, I appreciate the kindness and positive energy you bring.</p>
+      <p class="rv" data-say>There is a quiet kind of beauty in simply being yourself, without performing, without apologising, without becoming anyone else’s idea of you. It carries dignity. It carries worth that does not need to be earned or proven.</p>
+      <p class="rv" data-say>I hope your day goes smoothly, your efforts bring beautiful results, and you always have reasons to smile.</p>
+      <p class="rv pull" data-say>Keep being yourself.</p>
+    </div>
+  </section>
+
+  <section class="chap" id="c4">
+    <p class="num">Chapter 04 · A Prayer for You</p>
+    <div class="prayer rv">
+      <p data-say>May Allah fill your heart with peace, your days with happiness, and your efforts with success.</p>
+      <p data-say>May His blessings find you in every season, and may every door you knock on open with ease.</p>
+      <p class="amen" data-say>Ameen.</p>
+    </div>
+  </section>
+
+  <section class="chap" id="c5">
+    <p class="num">Chapter 05 · A Little Surprise</p>
+    <h2 class="display sm rv">One small thing, before you go</h2>
+    <button class="btn rv" id="surpriseBtn" type="button" aria-expanded="false" aria-controls="gist">Open Your Little Surprise</button>
+    <p class="gist" id="gist" data-say>And yes, I’m still expecting that little meeting gist you promised me! 😂</p>
+  </section>
+
+  <section class="chap" id="c6">
+    <p class="num">Chapter 06 · A Message from Sodiq</p>
+    <article class="letter rv">
+      <p data-say>Nuriyyah, thank you for being someone worth appreciating. There is nothing you need to do with this. It is only a small reminder that your presence is noticed and valued.</p>
+      <p class="sign">With a little thoughtfulness,<strong>Sodiq.</strong></p>
+    </article>
+    <div class="actions rv">
+      <a class="btn" id="replyBtn" href="https://wa.me/?text=Thank%20you%20Sodiq%2C%20this%20made%20me%20smile%20%F0%9F%98%8A%20The%20gist%20is%20coming%21" target="_blank" rel="noopener">Reply on WhatsApp</a>
+      <button class="btn ghost" id="againBtn" type="button">Begin again</button>
+    </div>
+    <p class="close rv">The Art of Being You</p>
+  </section>
+</main>
+
+<audio id="bgm" loop preload="none"></audio>
+<script src="js/main.js"></script>
+</body>
+</html>
